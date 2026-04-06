@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>קורס אנגלית אינטראקטיבי – יוחאי</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+<h1>קורס אנגלית אינטראקטיבי – יוחאי</h1>
+<p class="subtitle">ללמוד ולתרגל אנגלית **בתוך האתר**, מההתחלה ועד שיחה שוטפת</p>
+</header>
+
+<main class="content">
+<section class="card">
+<h2>בחר נושא ללמוד</h2>
+<div id="topicsArea"></div>
+</section>
+
+<section class="card">
+<h2>תרגול</h2>
+<div id="practiceArea" class="hidden">
+<div id="wordDisplay" class="bigword"></div>
+<input id="answerInput" placeholder="כתוב כאן את התשובה" />
+<button id="submitBtn">שלח</button>
+<div id="feedback"></div>
+<button id="nextBtn" class="hidden">הבא</button>
+</div>
+</section>
+
+<section class="card">
+<h2>צ'קליסט והתקדמות</h2>
+<ul id="checklist"></ul>
+<button id="resetChecklist">אפס צ'קליסט</button>
+</section>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>
